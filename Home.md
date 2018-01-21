@@ -2,7 +2,7 @@
 
 Fuel Moisture Stress Index (FMSI) was first proposed by [Yool (2001)](http://www.tandfonline.com/doi/abs/10.1080/10106040108542177), as a means of measuring the variation in live fuel moisture and thus its relative rigor or stress.
 
-The original per pixel FMSI, derived using the formula for the standard score, is computed using the pixel's [NDVI](https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index) recorded for a given time step/period in a given year, and the NDVI mean and NDVI standard deviation for the same time step/period across the entire time series. The FMSI of each pixel is thusly placed in its distinctive statistical location in a 'normal distribution'  that is defined by all a given pixel's FMSI values for the same time period (i.e., same 'Julian' period) across the entire time series.
+The original per pixel FMSI, derived using the formula for the [standard score](https://en.wikipedia.org/wiki/Standard_score), is computed using the pixel's [NDVI](https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index) recorded for a given time step/period in a given year, and the NDVI mean and NDVI standard deviation for the same time step/period across the entire time series. The FMSI of each pixel is thusly placed in its distinctive statistical location in a 'normal distribution'  that is defined by all a given pixel's FMSI values for the same time period (i.e., same 'Julian' period) across the entire time series.
 
 Tracking the FMSI for each year for a given pixel's 'phenoperiod' roughly yields, with some statistical rigor, interannual trends in (as we like to say) 'climate forcing' and are amenable to inferential analyses. 
 

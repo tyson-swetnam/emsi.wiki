@@ -12,16 +12,16 @@ Tracking the FMSI for each year for a given pixel's 'phenoperiod' roughly yields
 
 We are using [Google Earth Engine](https://code.earthengine.google.com/) to extract local and area values of the NDVI from a range of NASA and ESA satellites (Table 1), the [Daymet v3](https://daymet.ornl.gov/) gridded climate series, the [Gridmet](https://climate.northwestknowledge.net/METDATA/) fire danger rating.
 
-Table 1: Satellite time series
+Table 1: Satellites with NDVI radiometric bands, spatial, temporal resolution, and available dates.
 
 |Satellite|Red|NIR|Spatial (meters)|Temporal (days)|Dates Available|
 |---------|---|---|----------------|---------------|---------------|
-|PlanetScope|590 - 670 (Band 3)|780 - 860 (Band 4)|3|daily|7/2014-Present|
-|Sentinel-2|645.5 - 683.5 (Band 4)|762.6 - 906.7 (Band 8)|10|10 days|7/2105-Present|
-|Landsat 5|630 - 690 (Band 3)|770 - 900 (Band 4)|30|7,16|4/1984-11/2011|
-|Landsat 7|631 - 692 (Band 3)|772- 898 (Band 4)|30|7,16|6/1999-Present | 
-|Landsat 8|636 - 673 (Band 4)|851 - 879 (Band 5)|30|16|4/2013-Present|
-|MODIS|620 - 670 (Band 1)|841 - 876 (Band 2)|250, 500|daily,16|2/2000-Present|
-|AVHRR|580 - 680 (Band 1)|725 - 1100 (Band 2)|1090|daily|6/1981-Present|
-|VIIRS|600 - 680 (Band I1)|846 - 885 (Band I2)|375|daily|1/2012-Present|
+|[PlanetScope](https://www.planet.com/)|590 - 670 (Band 3)|780 - 860 (Band 4)|3|daily|7/2014-Present|
+|[Sentinel-2](https://sentinel.esa.int/web/sentinel/home)|645.5 - 683.5 (Band 4)|762.6 - 906.7 (Band 8)|10|10 days|7/2105-Present|
+|[Landsat 5](https://landsat.usgs.gov/landsat-5-history)|630 - 690 (Band 3)|770 - 900 (Band 4)|30|7,16|4/1984-11/2011|
+|[Landsat 7](https://landsat.gsfc.nasa.gov/landsat-7/)|631 - 692 (Band 3)|772- 898 (Band 4)|30|7,16|6/1999-Present | 
+|[Landsat 8](https://landsat.usgs.gov/landsat-8)|636 - 673 (Band 4)|851 - 879 (Band 5)|30|16|4/2013-Present|
+|[MODIS](https://modis.gsfc.nasa.gov/)|620 - 670 (Band 1)|841 - 876 (Band 2)|250, 500|daily,16|2/2000-Present|
+|[AVHRR](http://noaasis.noaa.gov/NOAASIS/ml/avhrr.html)|580 - 680 (Band 1)|725 - 1100 (Band 2)|1090|daily|6/1981-Present|
+|[VIIRS](https://jointmission.gsfc.nasa.gov/viirs.html)|600 - 680 (Band I1)|846 - 885 (Band I2)|375|daily|1/2012-Present|
 

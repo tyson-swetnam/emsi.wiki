@@ -10,7 +10,7 @@ Tracking the FMSI for each year for a given pixel's 'phenoperiod' roughly yields
 
 # Updates
 
-We are using [Google Earth Engine](https://code.earthengine.google.com/) to extract local and area values of the NDVI from a range of NASA and ESA satellites (Table 1), the [Daymet v3](https://daymet.ornl.gov/) gridded climate series, the [Gridmet](https://climate.northwestknowledge.net/METDATA/) fire danger rating.
+We are using [Google Earth Engine](https://code.earthengine.google.com/) to extract local and area values of the NDVI from a range of NASA and ESA satellites (Table 1), the [Daymet v3](https://daymet.ornl.gov/) gridded climate series and the [Gridmet](https://climate.northwestknowledge.net/METDATA/) [NFDRS fire danger indices](https://www.wfas.net/nfdrs2016/index.php/en/component/tags/tag/8-fire-danger-indices)(Table 2).
 
 Table 1: Satellites with NDVI radiometric bands, spatial, temporal resolution, and available dates.
 
@@ -25,3 +25,9 @@ Table 1: Satellites with NDVI radiometric bands, spatial, temporal resolution, a
 |[AVHRR](http://noaasis.noaa.gov/NOAASIS/ml/avhrr.html)|580 - 680 (Band 1)|725 - 1100 (Band 2)|1090|daily|6/1981-Present|
 |[VIIRS](https://jointmission.gsfc.nasa.gov/viirs.html)|600 - 680 (Band I1)|846 - 885 (Band I2)|375|daily|1/2012-Present|
 
+Table 2: Google Earth Engine climate and fire fuels products
+
+| Platform |Data type|Spatial (meters)|Temporal (days)|Dates Available|
+|----------|---------|----------------|---------------|---------------|
+|[Daymet](https://daymet.ornl.gov/)| temperature (C), vapor pressure (pascal), precipitation (mm)|1 km|daily|1980-Present|
+|[Gridmet](https://climate.northwestknowledge.net/METDATA/)|climate, [NFDRS fire danger indices](https://www.wfas.net/nfdrs2016/index.php/en/component/tags/tag/8-fire-danger-indices)|~4 km|daily|1979-2013|

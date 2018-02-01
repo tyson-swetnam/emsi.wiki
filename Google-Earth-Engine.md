@@ -1,4 +1,4 @@
-I calculated the NDVI of various EOS satellite data using GEE's java-script based API to calculate NDVI from the [Top of Atmosphere (TOA)](https://explorer.earthengine.google.com/#detail/LANDSAT%2FLC8_L1T_TOA) and [Surface Reflectance](https://explorer.earthengine.google.com/#detail/LANDSAT%2FLC08%2FC01%2FT1_SR) spectral bands; in some cases GEE provides a pre-calculated [NDVI product](https://explorer.earthengine.google.com/#detail/LANDSAT%2FLC8_L1T_8DAY_NDVI). 
+I calculated the NDVI of various EOS satellite data using GEE's java-script based API from the [Top of Atmosphere (TOA)](https://explorer.earthengine.google.com/#detail/LANDSAT%2FLC8_L1T_TOA) and [Surface Reflectance](https://explorer.earthengine.google.com/#detail/LANDSAT%2FLC08%2FC01%2FT1_SR) spectral bands; in some cases GEE provides a pre-calculated [NDVI product](https://explorer.earthengine.google.com/#detail/LANDSAT%2FLC8_L1T_8DAY_NDVI). 
 
 [NDVI function calculator tutorial](https://developers.google.com/earth-engine/tutorial_api_06)
 

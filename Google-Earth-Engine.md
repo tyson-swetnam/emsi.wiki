@@ -35,7 +35,7 @@ var calc_ndvi = function(tmp1_masked) {
 
 |file|
 |----|
-|[viirs](javascript/viirs_rincons_ndvi.js)|
+|[viirs](javascripts/viirs_rincon_ndvi.js)|
 |[modis]()|
 |[landsat]()|
 |[avhrr]()|

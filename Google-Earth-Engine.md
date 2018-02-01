@@ -32,3 +32,12 @@ var calc_ndvi = function(tmp1_masked) {
     .addBands(ee.Image.constant(1));
 };
 ```
+
+|file|
+|----|
+|[viirs](javascript/viirs_rincons_ndvi.js)|
+|[modis]()|
+|[landsat]()|
+|[avhrr]()|
+|[sentinel2]()|
+|[planetscope]()|

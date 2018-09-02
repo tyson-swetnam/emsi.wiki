@@ -19,7 +19,7 @@ The current fleet of EOS available on Google Earth Engine include:
 
 ## Sentinel-2
 
-[![Sensors](https://github.com/tyson-swetnam/emsi/blob/master/images/Sentinel_2-IMG_5873-trans.png =250x)](https://sentinel.esa.int/web/sentinel/missions/sentinel-2)
+[![Sentinel-2](https://github.com/tyson-swetnam/emsi/blob/master/images/Sentinel_2-IMG_5873-trans.png=250x)](https://sentinel.esa.int/web/sentinel/missions/sentinel-2)
 
 The Sentinel-2 earth observation mission, launched in June 2015, administered by the European Space Agency (ESA) as part of the Copernicus Program, performs terrestrial observations for forest monitoring, land cover change detection, and natural disaster management. There are currently two identical satellites, Sentinel 2A and 2B, in orbit. The two platforms have minor 1 to 5 nm differences in the radiometric calibrations of their spatial and spectral resolutions. 
 

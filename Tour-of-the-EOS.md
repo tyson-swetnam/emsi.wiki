@@ -25,7 +25,9 @@ The Sentinel-2 earth observation mission, launched in June 2015, administered by
 
 Since 1972, the Landsat series has continuously acquired space-based images of the Earth’s land surface, providing data for land use and land change research. The Landsat continuity mission, now Landsat 8 carries both the Operational Land Imager (OLI) and Thermal Infrared Sensor (TIRS). Landsat has a 16-day interval with multi-spatial resolution. 
 
-We use the [LEDAPS](https://landsat.usgs.gov/landsat-surface-reflectance-data-products)
+We use the [LEDAPS](https://landsat.usgs.gov/landsat-surface-reflectance-data-products) surface reflectance product, hosted by GEE. 
+
+[LEDAPS Product Guide](https://landsat.usgs.gov/sites/default/files/documents/ledaps_product_guide.pdf)
 
 ## MODIS
 

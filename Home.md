@@ -1,10 +1,12 @@
-# Welcome to the FMSI wiki!
+# Welcome to the EMSI wiki!
 
 Fuel Moisture Stress Index (FMSI) was first proposed by [Yool (2001)](http://www.tandfonline.com/doi/abs/10.1080/10106040108542177), as a means of measuring the variation in live fuel moisture and thus its relative rigor or stress.
 
-The original per pixel FMSI, derived using the formula for the [standard score](https://en.wikipedia.org/wiki/Standard_score), is computed using the pixel's [NDVI](https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index) recorded for a given time step/period in a given year, and the NDVI mean and NDVI standard deviation for the same time step/period across the entire time series. The FMSI of each pixel is thusly placed in its distinctive statistical location in a 'normal distribution'  that is defined by all a given pixel's FMSI values for the same time period (i.e., same 'Julian' period) across the entire time series.
 
-Tracking the FMSI for each year for a given pixel's 'phenoperiod' roughly yields, with some statistical rigor, interannual trends in (as we like to say) 'climate forcing' and are amenable to inferential analyses. 
+
+The original per pixel EMSI, derived using the formula for the [standard score](https://en.wikipedia.org/wiki/Standard_score), is computed using the pixel's [NDVI](https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index) recorded for a given time step/period in a given year, and the NDVI mean and NDVI standard deviation for the same time step/period across the entire time series. The FMSI of each pixel is thusly placed in its distinctive statistical location in a 'normal distribution'  that is defined by all a given pixel's FMSI values for the same time period (i.e., same 'Julian' period) across the entire time series.
+
+Tracking the EMSI for each year for a given pixel's 'phenoperiod' roughly yields, with some statistical rigor, interannual trends in (as we like to say) 'climate forcing' and are amenable to inferential analyses. 
 
 [Burgan and Hartford (1993)](https://www.fs.fed.us/rm/pubs_int/int_gtr297.pdf) computed Relative Greenness similarly in terms of using the same 'phenoperiod', producing descriptive statistics for NDVI in the context of live fuel moistures. The FMSI took the next step, converting the NDVI values to standard scores to enable inferential statistics and timeseries analyses. 
 
@@ -18,6 +20,7 @@ Table 1: Satellites with NDVI radiometric bands, spatial, temporal resolution, a
 |---------|---|---|----------------|---------------|---------------|
 |[PlanetScope](https://www.planet.com/)|590 - 670 (Band 3)|780 - 860 (Band 4)|3|daily|7/2014-Present|
 |[Sentinel-2](https://sentinel.esa.int/web/sentinel/home)|645.5 - 683.5 (Band 4)|762.6 - 906.7 (Band 8)|10|10 days|7/2105-Present|
+|[Landsat 4]()|band3|band4|30|7,16|8/1982-12/1998?|
 |[Landsat 5](https://landsat.usgs.gov/landsat-5-history)|630 - 690 (Band 3)|770 - 900 (Band 4)|30|7,16|4/1984-11/2011|
 |[Landsat 7](https://landsat.gsfc.nasa.gov/landsat-7/)|631 - 692 (Band 3)|772- 898 (Band 4)|30|7,16|6/1999-Present | 
 |[Landsat 8](https://landsat.usgs.gov/landsat-8)|636 - 673 (Band 4)|851 - 879 (Band 5)|30|16|4/2013-Present|

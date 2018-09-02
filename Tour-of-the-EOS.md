@@ -19,11 +19,13 @@ The current fleet of EOS available on Google Earth Engine include:
 
 ## Sentinel-2
 
-[![Sentinel-2](https://github.com/tyson-swetnam/emsi/blob/master/images/Sentinel_2-IMG_5873-trans.png=250x)](https://sentinel.esa.int/web/sentinel/missions/sentinel-2 "Sentinel-2")
+<img src="https://github.com/tyson-swetnam/emsi/blob/master/images/Sentinel_2-IMG_5873-trans.png" width="250">
 
 The Sentinel-2 earth observation mission, launched in June 2015, administered by the European Space Agency (ESA) as part of the Copernicus Program, performs terrestrial observations for forest monitoring, land cover change detection, and natural disaster management. There are currently two identical satellites, Sentinel 2A and 2B, in orbit. The two platforms have minor 1 to 5 nm differences in the radiometric calibrations of their spatial and spectral resolutions. 
 
 ## Landsat 4/5/7/8
+
+<img src="https://github.com/tyson-swetnam/emsi/blob/master/images/ldcm_still1_COL11.png" width="250">
 
 Since 1972, the Landsat series has continuously acquired space-based images of the Earth’s land surface, providing data for land use and land change research. The Landsat continuity mission, now Landsat 8 carries both the Operational Land Imager (OLI) and Thermal Infrared Sensor (TIRS). Landsat has a 16-day interval with multi-spatial resolution. 
 
@@ -32,6 +34,8 @@ We use the [LEDAPS](https://landsat.usgs.gov/landsat-surface-reflectance-data-pr
 [LEDAPS Product Guide](https://landsat.usgs.gov/sites/default/files/documents/ledaps_product_guide.pdf)
 
 ## MODIS
+
+<img src="https://github.com/tyson-swetnam/emsi/blob/master/images/Aqua_spacecraft_model.png" width="250">
 
 The Moderate Resolution Imaging Spectroradiometer (MODIS) on board the NASA Terra and Aqua satellites began collecting data in 1999. MODIS has a 16-day interval, multi-spatial resolution, products for vegetation greenness. There are two indices, the NDVI which provides continuity with the NOAA AVHRR NDVI time series for long-term historical and climate change applications, and the enhanced vegetation index (EVI) which minimizes canopy soil noise in dense vegetation. 
 

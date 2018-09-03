@@ -1,8 +1,8 @@
-I calculated the NDVI of various EOS satellite data in GEE's javascript API using [Top of Atmosphere (TOA)](https://explorer.earthengine.google.com/#detail/LANDSAT%2FLC8_L1T_TOA) and [Surface Reflectance](https://explorer.earthengine.google.com/#detail/LANDSAT%2FLC08%2FC01%2FT1_SR) bands; in some cases GEE provides a pre-calculated [NDVI product](https://explorer.earthengine.google.com/#detail/LANDSAT%2FLC8_L1T_8DAY_NDVI). 
+I calculated the NDVI of various EOS satellite data in GEE's javascript API using [Surface Reflectance](https://explorer.earthengine.google.com/#detail/LANDSAT%2FLC08%2FC01%2FT1_SR) data. 
 
 [NDVI function calculator tutorial](https://developers.google.com/earth-engine/tutorial_api_06)
 
-Prior to calculating NDVI, I attempted to remove any pixels with cloud, cloud shadow, or snow from the layers. While this operation was successful for most of the images, there are still pixels which have uncharacteristic spectral reflectances. Upon further investigation, I found these low values are typically cloud, shadow, or snow pixels that was not properly flagged by GEE's masking algorithms. I removed these points later in the analysis, once the data are in R.
+Prior to calculating NDVI, I attempted to remove any pixels with cloud, cloud shadow, or snow from the layers. While this operation was successful for most of the pixels in image scenes, there are still pixels which have uncharacteristic spectral reflectances. Upon further investigation, I found these low values are typically cloud, shadow, or snow pixels not properly flagged by the automated masking algorithms. 
 
 Example for MODIS data with quality control flags:
  

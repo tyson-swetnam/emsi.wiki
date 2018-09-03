@@ -41,14 +41,19 @@ The Moderate Resolution Imaging Spectroradiometer (MODIS) on board the NASA Terr
 
 ## AVHRR Series
 
+<img src="https://github.com/tyson-swetnam/emsi/blob/master/images/NOAA19.png" width="250">
+
 The primary mission of the Advanced Very High Resolution Radiometer (AVHRR) has been to monitor clouds and thermal emissions from the Earth surface. AVHRR data have been collected continuously since 1981. Due to the long period of observational data the sensor has also been used to monitor global land use and land change. 
 
 ## VIIRS
+ 
+<img src="https://github.com/tyson-swetnam/emsi/blob/master/images/14400221455_f97c692bb3_b.jpg" width="250">
  
 The Visible Infrared Imaging Radiometer Suite (VIIRS) began operation in October 2011. VIIRS observes atmosphere, ocean, and land surface at the same temporal resolution as AVHRR and MODIS platforms with several improvements. VIIRS produces two data sets, one used by the National Oceanic and Atmospheric Administration (NOAA) for use by the National Weather Services (NWS), and the other for NASA known as the Earth System Data Records (ESDR). The VIIRS ESDR data are used to monitor and investigate changes in vegetation and land cover / land use as well as the Earth’s energy budget at regional to global scale.
 
 # Private EOS data
 
 ## PlanetScope	
+<img src="https://github.com/tyson-swetnam/emsi/blob/master/images/dove.png" width="250">
 
 [PlanetScope](https://www.planet.com/products/planet-imagery/) (3 m) is a global 4-band daily image product operated by [Planet Labs](https://www.planet.com/) which began operation in mid 2015. The PlanetScope satellite constellation constitutes a 140+ CubeSat 3U form factor (10 cm × 10 cm × 30 cm) flock of ‘dove’ satellites. Planet Labs recently announced its Mission 1: “to image the entire terrestrial Earth surface every day,” to be complete and operational. These represent approximately 150 million km²/day of new imagery for use by resource managers.

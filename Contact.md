@@ -1,7 +1,7 @@
-#Contact
+# Contact
 
-Authors: Tyson L. Swetnam<sup>*</sup>, Stephen Yool, Donald A. Falk
+Authors: [Tyson L. Swetnam](https://tyson-swetnam.github.io/)<sup>*</sup>, Stephen Yool, Donald A. Falk
 
-Institution: University of Arizona
+Institution: [BIO5 Institute University of Arizona](http://www.bio5.org/)
 
-<sup>*</sup> Corresponding Author
+<sup>*</sup> Corresponding Author: tswetnam@cyverse.org 

@@ -1,15 +1,11 @@
 # Welcome to the EMSI wiki!
 
-Fuel Moisture Stress Index (FMSI) was first proposed by [Yool (2001)](http://www.tandfonline.com/doi/abs/10.1080/10106040108542177), as a means of measuring the variation in live fuel moisture and thus its relative rigor or stress.
+The following pages are used to help guide the user through calculating EMSI for any of the available EOS platforms on Google's Earth Engine.
 
+<a href="https://www.codecogs.com/eqnedit.php?latex=\dpi{200}&space;EMSI_{t}&space;=&space;\rho&space;\frac&space;{x_{t}&space;-&space;\mu_{T}}&space;{\sigma_{T}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\dpi{200}&space;EMSI_{t}&space;=&space;\rho&space;\frac&space;{x_{t}&space;-&space;\mu_{T}}&space;{\sigma_{T}}" title="EMSI_{t} = \rho \frac {x_{t} - \mu_{T}} {\sigma_{T}}" /></a>
 
+The original per pixel EMSI, derived using the formula for the [standard score](https://en.wikipedia.org/wiki/Standard_score), is computed using the pixel _x<sub>t</sub>_ [NDVI](https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index) recorded for a given date (_t_) in a given year, and the NDVI mean (_μ_) and NDVI standard deviation (_σ_) for the same date/period across the entire time series or reference time period (_T_). A coefficient _ρ_ is used to normalize or give a positive or negative sign to the index.
 
-The original per pixel EMSI, derived using the formula for the [standard score](https://en.wikipedia.org/wiki/Standard_score), is computed using the pixel's [NDVI](https://en.wikipedia.org/wiki/Normalized_difference_vegetation_index) recorded for a given time step/period in a given year, and the NDVI mean and NDVI standard deviation for the same time step/period across the entire time series. The FMSI of each pixel is thusly placed in its distinctive statistical location in a 'normal distribution'  that is defined by all a given pixel's FMSI values for the same time period (i.e., same 'Julian' period) across the entire time series.
+The EMSI of each pixel is thus placed in its distinctive statistical location in a 'normal distribution'  that is defined by all a given pixel's EMSI values for the same time period (i.e., same 'Julian' period) across the entire time series.
 
 Tracking the EMSI for each year for a given pixel's 'phenoperiod' roughly yields, with some statistical rigor, interannual trends in (as we like to say) 'climate forcing' and are amenable to inferential analyses. 
-
-[Burgan and Hartford (1993)](https://www.fs.fed.us/rm/pubs_int/int_gtr297.pdf) computed Relative Greenness similarly in terms of using the same 'phenoperiod', producing descriptive statistics for NDVI in the context of live fuel moistures. The FMSI took the next step, converting the NDVI values to standard scores to enable inferential statistics and timeseries analyses. 
-
-# Updates
-
-We are using [Google Earth Engine](https://code.earthengine.google.com/) to extract local and area values of the NDVI from a range of NASA and ESA satellites (Table 1), the [Daymet v3](https://daymet.ornl.gov/) gridded climate series and the [Gridmet](https://climate.northwestknowledge.net/METDATA/) [NFDRS fire danger indices](https://www.wfas.net/nfdrs2016/index.php/en/component/tags/tag/8-fire-danger-indices)(Table 2).

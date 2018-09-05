@@ -1,6 +1,10 @@
 # Welcome to the EMSI wiki!
 
-The following pages are used to help guide the user through calculating EMSI for any of the available EOS platforms on Google's Earth Engine.
+The following pages are to help guide the user through calculating an EMSI for any available EOS platform on Google's Earth Engine.
+
+***
+
+EMSI is calculated using the NDVI (or some [other vegetation spectral index](https://github.com/tyson-swetnam/emsi/wiki/6.-Calculating-EMSI-with-alternate-difference-indices)) 
 
 <a href="https://www.codecogs.com/eqnedit.php?latex=\dpi{200}&space;EMSI_{t}&space;=&space;\rho&space;\frac&space;{x_{t}&space;-&space;\mu_{T}}&space;{\sigma_{T}}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?\dpi{200}&space;EMSI_{t}&space;=&space;\rho&space;\frac&space;{x_{t}&space;-&space;\mu_{T}}&space;{\sigma_{T}}" title="EMSI_{t} = \rho \frac {x_{t} - \mu_{T}} {\sigma_{T}}" /></a>
 

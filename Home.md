@@ -1,6 +1,6 @@
 # Welcome to the EMSI wiki!
 
-The following pages are to help guide the user through calculating an EMSI for any available EOS platform on Google's Earth Engine.
+The following pages are to help guide you through our process for calculating the Ecosystem Moisture Stress Index (EMSI) for any available EOS platform, on Google's Earth Engine.
 
 ***
 

@@ -1,5 +1,7 @@
 # Welcome to the EMSI wiki!
 
+You can also view are materials here: https://tyson-swetnam.github.io/emsi
+
 The following pages are to help guide you through our process for calculating the Ecosystem Moisture Stress Index (EMSI) for any available EOS platform, on Google's Earth Engine.
 
 ***
